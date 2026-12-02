@@ -1,0 +1,4 @@
+tag,change,val_box_map50,val_psi_mae,val_over_recall,val_over_precision,val_over_f1,cpu_ms_per_img
+1stage_yolo26n_pose,"YOLO26n-Pose only (imgsz=256, 18 ep, fliplr=0)",0.9952,25.86,0.0,0.0,0.0,30.1
+2stage_kpt_base,"+ Stage 2 ResNet18-FPN-DSNT (128x128, 30 ep, bbox jitter only)",0.9952,1.1,0.9677,1.0,0.9836,48.1
+2stage_kpt_aug,"+ Domain aug (rot +-22 deg, lighting, glare, smudge, blur/noise)",0.9952,1.02,0.9677,0.9677,0.9677,50.6

@@ -1,0 +1,31 @@
+=== Evaluation Report (TEST) ===
+Pipeline: 2-Stage (YOLO26n-Pose + ResNet18-FPN-DSNT)
+Stage 1 : models/detector.pt
+Stage 2 : models/keypoint_net.pt
+ImgSz   : 256
+Conf    : 0.45
+Images  : 80 (GT gauges: 88)
+
+[Stage 1 Ultralytics mAP]
+Box mAP50      : 0.9292
+Box mAP50-95   : 0.7432
+Pose mAP50     : 0.9451
+Pose mAP50-95  : 0.7680
+
+[End-to-End Operating Point @ conf=0.45, IoU>=0.50]
+Detection      : Precision=0.9688, Recall=0.7045, F1=0.8158 (TP=62, FP=2, FN=26, HardNeg_FP=2)
+PSI Reading    : MAE=5.97 PSI, MedianAE=2.05 PSI, RMSE=13.10 PSI, Within5PSI=72.6%
+Overpressure   : Recall=0.5758, Precision=0.8636, F1=0.6909 (TP=19, FP=3, FN=14)
+CPU Latency    : 51.2 ms/image
+
+[Per-Station Breakdown]
+  station_09: imgs=40, gauges=39, DetP=1.000, DetR=1.000, PSI_MAE=8.63, OverR=0.857, OverP=0.800
+  station_10: imgs=40, gauges=49, DetP=0.920, DetR=0.469, PSI_MAE=1.48, OverR=0.368, OverP=1.000
+
+[Exported Error Cases (4 of 51 total error events)]
+  error_01_missed_gauge.png | images/test/station_10_0003.jpg | Missed gauge (FN): GT=93.8 PSI (OVERPRESSURE) | tags=blur;glare_station;high_noise;occluded_station;steep_tilt
+  error_02_false_positive.png | images/test/station_10_0006.jpg | False Positive (hard_neg): conf=0.53, Pred=55.2 PSI | tags=glare_station;hard_negative;high_noise;occluded_station
+  error_03_missed_overpressure.png | images/test/station_09_0008.jpg | Missed OVERPRESSURE: GT=93.0 PSI, Pred=32.9 PSI (err=60.1) | tags=glare_station;occluded_station;steep_tilt
+  error_04_false_overpressure.png | images/test/station_09_0006.jpg | False OVERPRESSURE: GT=74.8 PSI, Pred=89.1 PSI (err=14.3) | tags=glare_station;occluded_station;steep_tilt
+
+Kết quả test: Overpressure Recall = 0.576, Precision = 0.864, PSI MAE = 5.97 PSI, Box mAP50 = 0.929

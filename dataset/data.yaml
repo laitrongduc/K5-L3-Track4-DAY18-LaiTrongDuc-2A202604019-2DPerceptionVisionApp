@@ -1,0 +1,6 @@
+train: images/train
+val: images/val
+test: images/test
+kpt_shape: [4, 3]
+names:
+  0: pressure_gauge

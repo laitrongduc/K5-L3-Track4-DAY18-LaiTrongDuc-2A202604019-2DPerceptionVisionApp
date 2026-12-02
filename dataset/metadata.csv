@@ -1,0 +1,521 @@
+image_path,split,station,num_gauges,is_hard_negative,true_psis,tags
+images/train/station_01_0000.jpg,train,station_01,1,0,[68.09],
+images/train/station_01_0001.jpg,train,station_01,0,1,[],hard_negative
+images/train/station_01_0002.jpg,train,station_01,1,0,[75.05],
+images/train/station_01_0003.jpg,train,station_01,1,0,[82.56],blur
+images/train/station_01_0004.jpg,train,station_01,1,0,[95.02],
+images/train/station_01_0005.jpg,train,station_01,1,0,[45.82],
+images/train/station_01_0006.jpg,train,station_01,2,0,"[19.85, 67.99]",multi_gauge
+images/train/station_01_0007.jpg,train,station_01,0,1,[],hard_negative
+images/train/station_01_0008.jpg,train,station_01,1,0,[53.44],with_distractor
+images/train/station_01_0009.jpg,train,station_01,1,0,[81.29],
+images/train/station_01_0010.jpg,train,station_01,1,0,[12.83],with_distractor
+images/train/station_01_0011.jpg,train,station_01,1,0,[62.36],
+images/train/station_01_0012.jpg,train,station_01,1,0,[74.29],
+images/train/station_01_0013.jpg,train,station_01,1,0,[81.81],blur;with_distractor
+images/train/station_01_0014.jpg,train,station_01,1,0,[85.49],
+images/train/station_01_0015.jpg,train,station_01,0,1,[],hard_negative
+images/train/station_01_0016.jpg,train,station_01,1,0,[84.09],blur;with_distractor
+images/train/station_01_0017.jpg,train,station_01,0,1,[],blur;hard_negative
+images/train/station_01_0018.jpg,train,station_01,1,0,[69.51],with_distractor
+images/train/station_01_0019.jpg,train,station_01,2,0,"[82.17, 14.65]",multi_gauge
+images/train/station_01_0020.jpg,train,station_01,1,0,[70.83],with_distractor
+images/train/station_01_0021.jpg,train,station_01,1,0,[94.68],
+images/train/station_01_0022.jpg,train,station_01,1,0,[65.29],
+images/train/station_01_0023.jpg,train,station_01,1,0,[92.34],
+images/train/station_01_0024.jpg,train,station_01,1,0,[68.83],
+images/train/station_01_0025.jpg,train,station_01,1,0,[87.89],blur
+images/train/station_01_0026.jpg,train,station_01,2,0,"[72.57, 22.62]",multi_gauge
+images/train/station_01_0027.jpg,train,station_01,1,0,[88.72],with_distractor
+images/train/station_01_0028.jpg,train,station_01,1,0,[74.49],
+images/train/station_01_0029.jpg,train,station_01,1,0,[26.87],with_distractor
+images/train/station_01_0030.jpg,train,station_01,2,0,"[73.22, 87.11]",multi_gauge
+images/train/station_01_0031.jpg,train,station_01,1,0,[19.05],blur;with_distractor
+images/train/station_01_0032.jpg,train,station_01,1,0,[94.34],with_distractor
+images/train/station_01_0033.jpg,train,station_01,1,0,[81.43],
+images/train/station_01_0034.jpg,train,station_01,1,0,[48.14],
+images/train/station_01_0035.jpg,train,station_01,1,0,[86.88],with_distractor
+images/train/station_01_0036.jpg,train,station_01,1,0,[33.85],with_distractor
+images/train/station_01_0037.jpg,train,station_01,1,0,[69.93],with_distractor
+images/train/station_01_0038.jpg,train,station_01,1,0,[41.17],with_distractor
+images/train/station_01_0039.jpg,train,station_01,1,0,[89.98],with_distractor
+images/train/station_01_0040.jpg,train,station_01,0,1,[],hard_negative
+images/train/station_01_0041.jpg,train,station_01,1,0,[77.68],with_distractor
+images/train/station_01_0042.jpg,train,station_01,2,0,"[78.73, 50.86]",multi_gauge
+images/train/station_01_0043.jpg,train,station_01,1,0,[7.84],
+images/train/station_01_0044.jpg,train,station_01,1,0,[97.58],
+images/train/station_01_0045.jpg,train,station_01,1,0,[95.09],
+images/train/station_01_0046.jpg,train,station_01,1,0,[81.83],blur
+images/train/station_01_0047.jpg,train,station_01,0,1,[],blur;hard_negative
+images/train/station_01_0048.jpg,train,station_01,1,0,[74.12],blur
+images/train/station_01_0049.jpg,train,station_01,2,0,"[88.03, 30.66]",blur;multi_gauge
+images/train/station_01_0050.jpg,train,station_01,1,0,[59.81],
+images/train/station_01_0051.jpg,train,station_01,1,0,[92.88],blur
+images/train/station_01_0052.jpg,train,station_01,1,0,[88.77],
+images/train/station_01_0053.jpg,train,station_01,1,0,[5.55],
+images/train/station_01_0054.jpg,train,station_01,1,0,[37.74],with_distractor
+images/train/station_01_0055.jpg,train,station_01,1,0,[33.5],
+images/train/station_01_0056.jpg,train,station_01,1,0,[42.55],
+images/train/station_01_0057.jpg,train,station_01,1,0,[89.96],
+images/train/station_01_0058.jpg,train,station_01,1,0,[81.74],blur;with_distractor
+images/train/station_01_0059.jpg,train,station_01,1,0,[42.94],
+images/train/station_02_0000.jpg,train,station_02,1,0,[19.65],
+images/train/station_02_0001.jpg,train,station_02,1,0,[81.43],with_distractor
+images/train/station_02_0002.jpg,train,station_02,1,0,[93.5],
+images/train/station_02_0003.jpg,train,station_02,2,0,"[81.84, 80.81]",multi_gauge
+images/train/station_02_0004.jpg,train,station_02,1,0,[50.45],
+images/train/station_02_0005.jpg,train,station_02,1,0,[94.73],
+images/train/station_02_0006.jpg,train,station_02,1,0,[29.07],with_distractor
+images/train/station_02_0007.jpg,train,station_02,1,0,[66.9],
+images/train/station_02_0008.jpg,train,station_02,0,1,[],hard_negative
+images/train/station_02_0009.jpg,train,station_02,1,0,[77.8],blur
+images/train/station_02_0010.jpg,train,station_02,1,0,[86.77],blur
+images/train/station_02_0011.jpg,train,station_02,1,0,[16.0],
+images/train/station_02_0012.jpg,train,station_02,1,0,[70.92],with_distractor
+images/train/station_02_0013.jpg,train,station_02,1,0,[89.42],with_distractor
+images/train/station_02_0014.jpg,train,station_02,0,1,[],blur;hard_negative
+images/train/station_02_0015.jpg,train,station_02,1,0,[98.36],
+images/train/station_02_0016.jpg,train,station_02,2,0,"[35.33, 54.89]",multi_gauge
+images/train/station_02_0017.jpg,train,station_02,2,0,"[94.06, 91.11]",multi_gauge
+images/train/station_02_0018.jpg,train,station_02,0,1,[],hard_negative
+images/train/station_02_0019.jpg,train,station_02,1,0,[21.75],blur;with_distractor
+images/train/station_02_0020.jpg,train,station_02,1,0,[81.03],with_distractor
+images/train/station_02_0021.jpg,train,station_02,1,0,[66.67],
+images/train/station_02_0022.jpg,train,station_02,1,0,[15.41],with_distractor
+images/train/station_02_0023.jpg,train,station_02,1,0,[60.09],
+images/train/station_02_0024.jpg,train,station_02,1,0,[66.33],
+images/train/station_02_0025.jpg,train,station_02,2,0,"[28.81, 28.36]",multi_gauge
+images/train/station_02_0026.jpg,train,station_02,1,0,[76.29],with_distractor
+images/train/station_02_0027.jpg,train,station_02,1,0,[45.62],
+images/train/station_02_0028.jpg,train,station_02,1,0,[66.46],with_distractor
+images/train/station_02_0029.jpg,train,station_02,1,0,[86.58],with_distractor
+images/train/station_02_0030.jpg,train,station_02,1,0,[25.45],blur;with_distractor
+images/train/station_02_0031.jpg,train,station_02,1,0,[94.91],
+images/train/station_02_0032.jpg,train,station_02,0,1,[],hard_negative
+images/train/station_02_0033.jpg,train,station_02,1,0,[55.57],with_distractor
+images/train/station_02_0034.jpg,train,station_02,1,0,[66.73],with_distractor
+images/train/station_02_0035.jpg,train,station_02,1,0,[21.28],with_distractor
+images/train/station_02_0036.jpg,train,station_02,1,0,[92.3],with_distractor
+images/train/station_02_0037.jpg,train,station_02,1,0,[83.8],blur
+images/train/station_02_0038.jpg,train,station_02,2,0,"[94.52, 87.4]",blur;multi_gauge
+images/train/station_02_0039.jpg,train,station_02,1,0,[80.84],
+images/train/station_02_0040.jpg,train,station_02,1,0,[68.96],with_distractor
+images/train/station_02_0041.jpg,train,station_02,1,0,[69.6],with_distractor
+images/train/station_02_0042.jpg,train,station_02,1,0,[39.99],blur
+images/train/station_02_0043.jpg,train,station_02,1,0,[54.36],
+images/train/station_02_0044.jpg,train,station_02,1,0,[6.28],
+images/train/station_02_0045.jpg,train,station_02,1,0,[82.44],
+images/train/station_02_0046.jpg,train,station_02,0,1,[],blur;hard_negative
+images/train/station_02_0047.jpg,train,station_02,1,0,[97.75],
+images/train/station_02_0048.jpg,train,station_02,1,0,[55.52],
+images/train/station_02_0049.jpg,train,station_02,1,0,[13.51],blur;with_distractor
+images/train/station_02_0050.jpg,train,station_02,1,0,[78.42],blur;with_distractor
+images/train/station_02_0051.jpg,train,station_02,1,0,[81.8],
+images/train/station_02_0052.jpg,train,station_02,0,1,[],hard_negative
+images/train/station_02_0053.jpg,train,station_02,1,0,[86.69],with_distractor
+images/train/station_02_0054.jpg,train,station_02,1,0,[38.34],with_distractor
+images/train/station_02_0055.jpg,train,station_02,1,0,[76.38],blur
+images/train/station_02_0056.jpg,train,station_02,1,0,[25.35],
+images/train/station_02_0057.jpg,train,station_02,1,0,[72.03],
+images/train/station_02_0058.jpg,train,station_02,1,0,[46.53],
+images/train/station_02_0059.jpg,train,station_02,1,0,[82.18],
+images/train/station_03_0000.jpg,train,station_03,1,0,[70.25],
+images/train/station_03_0001.jpg,train,station_03,2,0,"[91.55, 91.25]",blur;multi_gauge
+images/train/station_03_0002.jpg,train,station_03,1,0,[86.77],
+images/train/station_03_0003.jpg,train,station_03,1,0,[84.64],with_distractor
+images/train/station_03_0004.jpg,train,station_03,1,0,[9.45],with_distractor
+images/train/station_03_0005.jpg,train,station_03,2,0,"[3.51, 30.27]",blur;multi_gauge
+images/train/station_03_0006.jpg,train,station_03,1,0,[52.24],blur
+images/train/station_03_0007.jpg,train,station_03,1,0,[81.92],blur
+images/train/station_03_0008.jpg,train,station_03,2,0,"[86.07, 29.91]",multi_gauge
+images/train/station_03_0009.jpg,train,station_03,1,0,[56.37],
+images/train/station_03_0010.jpg,train,station_03,1,0,[28.42],with_distractor
+images/train/station_03_0011.jpg,train,station_03,1,0,[97.35],
+images/train/station_03_0012.jpg,train,station_03,1,0,[88.4],with_distractor
+images/train/station_03_0013.jpg,train,station_03,2,0,"[46.62, 82.84]",blur;multi_gauge
+images/train/station_03_0014.jpg,train,station_03,1,0,[87.97],with_distractor
+images/train/station_03_0015.jpg,train,station_03,1,0,[78.44],blur
+images/train/station_03_0016.jpg,train,station_03,1,0,[77.71],
+images/train/station_03_0017.jpg,train,station_03,1,0,[94.05],
+images/train/station_03_0018.jpg,train,station_03,1,0,[83.55],
+images/train/station_03_0019.jpg,train,station_03,1,0,[87.28],with_distractor
+images/train/station_03_0020.jpg,train,station_03,1,0,[44.4],with_distractor
+images/train/station_03_0021.jpg,train,station_03,1,0,[84.14],with_distractor
+images/train/station_03_0022.jpg,train,station_03,1,0,[68.74],blur
+images/train/station_03_0023.jpg,train,station_03,1,0,[87.59],
+images/train/station_03_0024.jpg,train,station_03,1,0,[66.27],blur
+images/train/station_03_0025.jpg,train,station_03,1,0,[11.75],with_distractor
+images/train/station_03_0026.jpg,train,station_03,1,0,[58.68],
+images/train/station_03_0027.jpg,train,station_03,1,0,[66.23],
+images/train/station_03_0028.jpg,train,station_03,1,0,[15.17],with_distractor
+images/train/station_03_0029.jpg,train,station_03,1,0,[65.26],blur
+images/train/station_03_0030.jpg,train,station_03,1,0,[96.79],blur;with_distractor
+images/train/station_03_0031.jpg,train,station_03,2,0,"[92.58, 65.71]",multi_gauge
+images/train/station_03_0032.jpg,train,station_03,1,0,[94.7],with_distractor
+images/train/station_03_0033.jpg,train,station_03,1,0,[43.09],
+images/train/station_03_0034.jpg,train,station_03,2,0,"[77.78, 65.74]",multi_gauge
+images/train/station_03_0035.jpg,train,station_03,1,0,[98.05],with_distractor
+images/train/station_03_0036.jpg,train,station_03,0,1,[],hard_negative
+images/train/station_03_0037.jpg,train,station_03,1,0,[24.35],with_distractor
+images/train/station_03_0038.jpg,train,station_03,1,0,[11.78],with_distractor
+images/train/station_03_0039.jpg,train,station_03,1,0,[22.1],
+images/train/station_03_0040.jpg,train,station_03,1,0,[74.6],
+images/train/station_03_0041.jpg,train,station_03,1,0,[6.77],
+images/train/station_03_0042.jpg,train,station_03,2,0,"[26.68, 35.39]",multi_gauge
+images/train/station_03_0043.jpg,train,station_03,1,0,[65.88],
+images/train/station_03_0044.jpg,train,station_03,0,1,[],blur;hard_negative
+images/train/station_03_0045.jpg,train,station_03,2,0,"[28.12, 8.39]",blur;multi_gauge
+images/train/station_03_0046.jpg,train,station_03,1,0,[85.48],
+images/train/station_03_0047.jpg,train,station_03,0,1,[],hard_negative
+images/train/station_03_0048.jpg,train,station_03,0,1,[],hard_negative
+images/train/station_03_0049.jpg,train,station_03,1,0,[54.85],blur
+images/train/station_03_0050.jpg,train,station_03,1,0,[43.48],blur;with_distractor
+images/train/station_03_0051.jpg,train,station_03,0,1,[],hard_negative
+images/train/station_03_0052.jpg,train,station_03,1,0,[72.02],
+images/train/station_03_0053.jpg,train,station_03,0,1,[],hard_negative
+images/train/station_03_0054.jpg,train,station_03,2,0,"[24.36, 10.65]",multi_gauge
+images/train/station_03_0055.jpg,train,station_03,1,0,[44.69],blur
+images/train/station_03_0056.jpg,train,station_03,1,0,[82.08],
+images/train/station_03_0057.jpg,train,station_03,1,0,[74.94],
+images/train/station_03_0058.jpg,train,station_03,1,0,[91.8],
+images/train/station_03_0059.jpg,train,station_03,1,0,[92.83],blur
+images/train/station_04_0000.jpg,train,station_04,1,0,[86.66],blur
+images/train/station_04_0001.jpg,train,station_04,1,0,[54.17],
+images/train/station_04_0002.jpg,train,station_04,1,0,[70.06],with_distractor
+images/train/station_04_0003.jpg,train,station_04,1,0,[93.55],with_distractor
+images/train/station_04_0004.jpg,train,station_04,1,0,[89.86],blur
+images/train/station_04_0005.jpg,train,station_04,1,0,[71.87],blur
+images/train/station_04_0006.jpg,train,station_04,1,0,[42.79],with_distractor
+images/train/station_04_0007.jpg,train,station_04,1,0,[23.38],with_distractor
+images/train/station_04_0008.jpg,train,station_04,1,0,[48.16],
+images/train/station_04_0009.jpg,train,station_04,2,0,"[81.5, 72.0]",multi_gauge
+images/train/station_04_0010.jpg,train,station_04,1,0,[86.2],
+images/train/station_04_0011.jpg,train,station_04,1,0,[77.31],with_distractor
+images/train/station_04_0012.jpg,train,station_04,1,0,[46.17],with_distractor
+images/train/station_04_0013.jpg,train,station_04,1,0,[97.21],with_distractor
+images/train/station_04_0014.jpg,train,station_04,1,0,[93.25],with_distractor
+images/train/station_04_0015.jpg,train,station_04,1,0,[78.63],
+images/train/station_04_0016.jpg,train,station_04,1,0,[89.23],
+images/train/station_04_0017.jpg,train,station_04,1,0,[73.8],with_distractor
+images/train/station_04_0018.jpg,train,station_04,1,0,[32.7],
+images/train/station_04_0019.jpg,train,station_04,1,0,[67.08],
+images/train/station_04_0020.jpg,train,station_04,1,0,[68.71],
+images/train/station_04_0021.jpg,train,station_04,2,0,"[71.1, 76.67]",blur;multi_gauge
+images/train/station_04_0022.jpg,train,station_04,1,0,[93.37],
+images/train/station_04_0023.jpg,train,station_04,1,0,[85.31],with_distractor
+images/train/station_04_0024.jpg,train,station_04,1,0,[82.29],
+images/train/station_04_0025.jpg,train,station_04,2,0,"[6.72, 69.26]",multi_gauge
+images/train/station_04_0026.jpg,train,station_04,1,0,[68.38],
+images/train/station_04_0027.jpg,train,station_04,2,0,"[8.58, 12.85]",blur;multi_gauge
+images/train/station_04_0028.jpg,train,station_04,1,0,[57.1],
+images/train/station_04_0029.jpg,train,station_04,1,0,[70.42],
+images/train/station_04_0030.jpg,train,station_04,1,0,[70.63],
+images/train/station_04_0031.jpg,train,station_04,1,0,[33.77],blur
+images/train/station_04_0032.jpg,train,station_04,2,0,"[85.42, 93.55]",multi_gauge
+images/train/station_04_0033.jpg,train,station_04,0,1,[],hard_negative
+images/train/station_04_0034.jpg,train,station_04,1,0,[32.82],with_distractor
+images/train/station_04_0035.jpg,train,station_04,0,1,[],hard_negative
+images/train/station_04_0036.jpg,train,station_04,1,0,[88.13],blur
+images/train/station_04_0037.jpg,train,station_04,1,0,[39.95],blur
+images/train/station_04_0038.jpg,train,station_04,1,0,[69.07],blur;with_distractor
+images/train/station_04_0039.jpg,train,station_04,0,1,[],hard_negative
+images/train/station_04_0040.jpg,train,station_04,2,0,"[14.97, 82.5]",multi_gauge
+images/train/station_04_0041.jpg,train,station_04,1,0,[71.98],with_distractor
+images/train/station_04_0042.jpg,train,station_04,1,0,[38.33],blur
+images/train/station_04_0043.jpg,train,station_04,1,0,[49.59],
+images/train/station_04_0044.jpg,train,station_04,0,1,[],hard_negative
+images/train/station_04_0045.jpg,train,station_04,1,0,[76.19],
+images/train/station_04_0046.jpg,train,station_04,1,0,[86.08],with_distractor
+images/train/station_04_0047.jpg,train,station_04,1,0,[37.4],blur
+images/train/station_04_0048.jpg,train,station_04,1,0,[93.34],with_distractor
+images/train/station_04_0049.jpg,train,station_04,2,0,"[28.51, 35.77]",multi_gauge
+images/train/station_04_0050.jpg,train,station_04,1,0,[4.07],
+images/train/station_04_0051.jpg,train,station_04,1,0,[4.43],blur
+images/train/station_04_0052.jpg,train,station_04,1,0,[55.18],
+images/train/station_04_0053.jpg,train,station_04,0,1,[],hard_negative
+images/train/station_04_0054.jpg,train,station_04,0,1,[],hard_negative
+images/train/station_04_0055.jpg,train,station_04,2,0,"[87.42, 82.47]",multi_gauge
+images/train/station_04_0056.jpg,train,station_04,1,0,[41.5],with_distractor
+images/train/station_04_0057.jpg,train,station_04,1,0,[10.44],with_distractor
+images/train/station_04_0058.jpg,train,station_04,1,0,[77.0],
+images/train/station_04_0059.jpg,train,station_04,1,0,[82.13],
+images/train/station_05_0000.jpg,train,station_05,1,0,[38.7],
+images/train/station_05_0001.jpg,train,station_05,1,0,[89.41],
+images/train/station_05_0002.jpg,train,station_05,1,0,[10.92],
+images/train/station_05_0003.jpg,train,station_05,1,0,[34.18],with_distractor
+images/train/station_05_0004.jpg,train,station_05,1,0,[71.07],
+images/train/station_05_0005.jpg,train,station_05,0,1,[],blur;hard_negative
+images/train/station_05_0006.jpg,train,station_05,2,0,"[91.34, 98.42]",blur;multi_gauge
+images/train/station_05_0007.jpg,train,station_05,0,1,[],blur;hard_negative
+images/train/station_05_0008.jpg,train,station_05,2,0,"[98.04, 85.99]",multi_gauge
+images/train/station_05_0009.jpg,train,station_05,1,0,[47.71],
+images/train/station_05_0010.jpg,train,station_05,1,0,[32.23],
+images/train/station_05_0011.jpg,train,station_05,1,0,[90.16],
+images/train/station_05_0012.jpg,train,station_05,2,0,"[46.92, 8.0]",blur;multi_gauge
+images/train/station_05_0013.jpg,train,station_05,2,0,"[72.14, 60.37]",multi_gauge
+images/train/station_05_0014.jpg,train,station_05,1,0,[69.22],
+images/train/station_05_0015.jpg,train,station_05,1,0,[87.41],with_distractor
+images/train/station_05_0016.jpg,train,station_05,1,0,[84.28],
+images/train/station_05_0017.jpg,train,station_05,1,0,[91.92],with_distractor
+images/train/station_05_0018.jpg,train,station_05,0,1,[],blur;hard_negative
+images/train/station_05_0019.jpg,train,station_05,2,0,"[45.8, 20.95]",blur;multi_gauge
+images/train/station_05_0020.jpg,train,station_05,1,0,[83.2],
+images/train/station_05_0021.jpg,train,station_05,0,1,[],hard_negative
+images/train/station_05_0022.jpg,train,station_05,1,0,[8.06],blur
+images/train/station_05_0023.jpg,train,station_05,1,0,[47.35],with_distractor
+images/train/station_05_0024.jpg,train,station_05,1,0,[76.61],blur;with_distractor
+images/train/station_05_0025.jpg,train,station_05,2,0,"[75.59, 24.58]",multi_gauge
+images/train/station_05_0026.jpg,train,station_05,1,0,[81.22],with_distractor
+images/train/station_05_0027.jpg,train,station_05,1,0,[70.09],
+images/train/station_05_0028.jpg,train,station_05,2,0,"[66.31, 89.25]",blur;multi_gauge
+images/train/station_05_0029.jpg,train,station_05,2,0,"[89.17, 43.18]",multi_gauge
+images/train/station_05_0030.jpg,train,station_05,2,0,"[60.62, 82.54]",blur;multi_gauge
+images/train/station_05_0031.jpg,train,station_05,1,0,[51.02],
+images/train/station_05_0032.jpg,train,station_05,1,0,[89.58],blur;with_distractor
+images/train/station_05_0033.jpg,train,station_05,1,0,[73.11],blur;with_distractor
+images/train/station_05_0034.jpg,train,station_05,1,0,[65.44],blur
+images/train/station_05_0035.jpg,train,station_05,1,0,[26.77],with_distractor
+images/train/station_05_0036.jpg,train,station_05,2,0,"[82.7, 48.75]",multi_gauge
+images/train/station_05_0037.jpg,train,station_05,1,0,[88.68],with_distractor
+images/train/station_05_0038.jpg,train,station_05,2,0,"[97.15, 66.29]",multi_gauge
+images/train/station_05_0039.jpg,train,station_05,1,0,[75.92],
+images/train/station_05_0040.jpg,train,station_05,1,0,[72.41],
+images/train/station_05_0041.jpg,train,station_05,1,0,[75.35],blur
+images/train/station_05_0042.jpg,train,station_05,1,0,[85.06],with_distractor
+images/train/station_05_0043.jpg,train,station_05,1,0,[68.71],
+images/train/station_05_0044.jpg,train,station_05,2,0,"[32.55, 47.35]",multi_gauge
+images/train/station_05_0045.jpg,train,station_05,1,0,[88.93],blur;with_distractor
+images/train/station_05_0046.jpg,train,station_05,1,0,[8.89],
+images/train/station_05_0047.jpg,train,station_05,2,0,"[67.58, 69.05]",multi_gauge
+images/train/station_05_0048.jpg,train,station_05,1,0,[54.78],
+images/train/station_05_0049.jpg,train,station_05,1,0,[45.22],
+images/train/station_05_0050.jpg,train,station_05,2,0,"[45.27, 73.81]",multi_gauge
+images/train/station_05_0051.jpg,train,station_05,1,0,[66.78],blur
+images/train/station_05_0052.jpg,train,station_05,2,0,"[48.82, 75.94]",multi_gauge
+images/train/station_05_0053.jpg,train,station_05,1,0,[48.22],with_distractor
+images/train/station_05_0054.jpg,train,station_05,1,0,[57.03],
+images/train/station_05_0055.jpg,train,station_05,1,0,[87.42],
+images/train/station_05_0056.jpg,train,station_05,1,0,[62.95],
+images/train/station_05_0057.jpg,train,station_05,0,1,[],hard_negative
+images/train/station_05_0058.jpg,train,station_05,1,0,[90.94],with_distractor
+images/train/station_05_0059.jpg,train,station_05,0,1,[],blur;hard_negative
+images/train/station_06_0000.jpg,train,station_06,1,0,[91.85],
+images/train/station_06_0001.jpg,train,station_06,1,0,[86.65],with_distractor
+images/train/station_06_0002.jpg,train,station_06,2,0,"[82.64, 31.86]",multi_gauge
+images/train/station_06_0003.jpg,train,station_06,1,0,[93.66],
+images/train/station_06_0004.jpg,train,station_06,1,0,[89.88],
+images/train/station_06_0005.jpg,train,station_06,2,0,"[78.29, 34.24]",multi_gauge
+images/train/station_06_0006.jpg,train,station_06,1,0,[13.66],with_distractor
+images/train/station_06_0007.jpg,train,station_06,1,0,[67.33],
+images/train/station_06_0008.jpg,train,station_06,1,0,[36.45],blur
+images/train/station_06_0009.jpg,train,station_06,1,0,[89.62],blur;with_distractor
+images/train/station_06_0010.jpg,train,station_06,1,0,[85.33],with_distractor
+images/train/station_06_0011.jpg,train,station_06,1,0,[10.11],
+images/train/station_06_0012.jpg,train,station_06,1,0,[67.19],blur;with_distractor
+images/train/station_06_0013.jpg,train,station_06,0,1,[],hard_negative
+images/train/station_06_0014.jpg,train,station_06,1,0,[93.3],
+images/train/station_06_0015.jpg,train,station_06,1,0,[65.18],
+images/train/station_06_0016.jpg,train,station_06,1,0,[87.09],with_distractor
+images/train/station_06_0017.jpg,train,station_06,2,0,"[3.63, 19.88]",multi_gauge
+images/train/station_06_0018.jpg,train,station_06,1,0,[89.81],with_distractor
+images/train/station_06_0019.jpg,train,station_06,1,0,[71.76],blur
+images/train/station_06_0020.jpg,train,station_06,1,0,[36.6],
+images/train/station_06_0021.jpg,train,station_06,1,0,[96.96],
+images/train/station_06_0022.jpg,train,station_06,0,1,[],hard_negative
+images/train/station_06_0023.jpg,train,station_06,1,0,[81.94],blur;with_distractor
+images/train/station_06_0024.jpg,train,station_06,1,0,[71.04],with_distractor
+images/train/station_06_0025.jpg,train,station_06,1,0,[91.58],with_distractor
+images/train/station_06_0026.jpg,train,station_06,1,0,[70.89],
+images/train/station_06_0027.jpg,train,station_06,1,0,[48.02],with_distractor
+images/train/station_06_0028.jpg,train,station_06,1,0,[72.46],
+images/train/station_06_0029.jpg,train,station_06,1,0,[25.4],
+images/train/station_06_0030.jpg,train,station_06,1,0,[58.67],
+images/train/station_06_0031.jpg,train,station_06,1,0,[87.1],with_distractor
+images/train/station_06_0032.jpg,train,station_06,0,1,[],blur;hard_negative
+images/train/station_06_0033.jpg,train,station_06,1,0,[25.65],
+images/train/station_06_0034.jpg,train,station_06,1,0,[37.29],blur
+images/train/station_06_0035.jpg,train,station_06,1,0,[69.2],
+images/train/station_06_0036.jpg,train,station_06,1,0,[97.52],blur
+images/train/station_06_0037.jpg,train,station_06,0,1,[],hard_negative
+images/train/station_06_0038.jpg,train,station_06,1,0,[21.64],blur;with_distractor
+images/train/station_06_0039.jpg,train,station_06,2,0,"[42.89, 48.36]",multi_gauge
+images/train/station_06_0040.jpg,train,station_06,1,0,[44.0],blur
+images/train/station_06_0041.jpg,train,station_06,1,0,[83.94],
+images/train/station_06_0042.jpg,train,station_06,1,0,[93.37],blur
+images/train/station_06_0043.jpg,train,station_06,1,0,[27.15],
+images/train/station_06_0044.jpg,train,station_06,1,0,[54.29],
+images/train/station_06_0045.jpg,train,station_06,0,1,[],hard_negative
+images/train/station_06_0046.jpg,train,station_06,1,0,[70.81],blur
+images/train/station_06_0047.jpg,train,station_06,1,0,[89.86],blur
+images/train/station_06_0048.jpg,train,station_06,1,0,[86.57],
+images/train/station_06_0049.jpg,train,station_06,1,0,[70.57],
+images/train/station_06_0050.jpg,train,station_06,0,1,[],hard_negative
+images/train/station_06_0051.jpg,train,station_06,1,0,[14.7],
+images/train/station_06_0052.jpg,train,station_06,1,0,[93.68],with_distractor
+images/train/station_06_0053.jpg,train,station_06,1,0,[86.75],
+images/train/station_06_0054.jpg,train,station_06,1,0,[33.24],with_distractor
+images/train/station_06_0055.jpg,train,station_06,1,0,[90.59],
+images/train/station_06_0056.jpg,train,station_06,2,0,"[20.96, 18.82]",multi_gauge
+images/train/station_06_0057.jpg,train,station_06,1,0,[63.25],blur
+images/train/station_06_0058.jpg,train,station_06,1,0,[75.84],
+images/train/station_06_0059.jpg,train,station_06,1,0,[69.76],
+images/val/station_07_0000.jpg,val,station_07,1,0,[83.69],glare_station
+images/val/station_07_0001.jpg,val,station_07,1,0,[6.55],glare_station
+images/val/station_07_0002.jpg,val,station_07,1,0,[69.5],glare_station
+images/val/station_07_0003.jpg,val,station_07,1,0,[33.76],glare_station
+images/val/station_07_0004.jpg,val,station_07,1,0,[58.79],blur;glare_station
+images/val/station_07_0005.jpg,val,station_07,1,0,[44.19],blur;glare_station
+images/val/station_07_0006.jpg,val,station_07,1,0,[83.9],glare_station;with_distractor
+images/val/station_07_0007.jpg,val,station_07,1,0,[35.32],glare_station
+images/val/station_07_0008.jpg,val,station_07,1,0,[18.56],glare_station
+images/val/station_07_0009.jpg,val,station_07,1,0,[94.76],glare_station
+images/val/station_07_0010.jpg,val,station_07,1,0,[89.26],glare_station
+images/val/station_07_0011.jpg,val,station_07,0,1,[],glare_station;hard_negative
+images/val/station_07_0012.jpg,val,station_07,1,0,[71.68],blur;glare_station
+images/val/station_07_0013.jpg,val,station_07,1,0,[82.0],glare_station
+images/val/station_07_0014.jpg,val,station_07,1,0,[75.28],glare_station
+images/val/station_07_0015.jpg,val,station_07,1,0,[51.49],glare_station
+images/val/station_07_0016.jpg,val,station_07,2,0,"[67.76, 81.86]",glare_station;multi_gauge
+images/val/station_07_0017.jpg,val,station_07,1,0,[49.67],glare_station
+images/val/station_07_0018.jpg,val,station_07,1,0,[87.37],glare_station
+images/val/station_07_0019.jpg,val,station_07,1,0,[34.39],glare_station;with_distractor
+images/val/station_07_0020.jpg,val,station_07,1,0,[97.88],blur;glare_station;with_distractor
+images/val/station_07_0021.jpg,val,station_07,1,0,[75.97],glare_station
+images/val/station_07_0022.jpg,val,station_07,1,0,[69.52],glare_station;with_distractor
+images/val/station_07_0023.jpg,val,station_07,1,0,[72.35],blur;glare_station
+images/val/station_07_0024.jpg,val,station_07,2,0,"[69.89, 94.08]",glare_station;multi_gauge
+images/val/station_07_0025.jpg,val,station_07,2,0,"[13.95, 81.9]",glare_station;multi_gauge
+images/val/station_07_0026.jpg,val,station_07,1,0,[89.14],glare_station;with_distractor
+images/val/station_07_0027.jpg,val,station_07,1,0,[25.02],glare_station
+images/val/station_07_0028.jpg,val,station_07,1,0,[83.46],glare_station
+images/val/station_07_0029.jpg,val,station_07,1,0,[59.68],blur;glare_station
+images/val/station_07_0030.jpg,val,station_07,2,0,"[27.38, 35.61]",blur;glare_station;multi_gauge
+images/val/station_07_0031.jpg,val,station_07,0,1,[],glare_station;hard_negative
+images/val/station_07_0032.jpg,val,station_07,1,0,[32.17],glare_station;with_distractor
+images/val/station_07_0033.jpg,val,station_07,1,0,[96.66],blur;glare_station
+images/val/station_07_0034.jpg,val,station_07,0,1,[],blur;glare_station;hard_negative
+images/val/station_07_0035.jpg,val,station_07,2,0,"[40.85, 89.67]",glare_station;multi_gauge
+images/val/station_07_0036.jpg,val,station_07,1,0,[71.83],glare_station
+images/val/station_07_0037.jpg,val,station_07,1,0,[40.09],glare_station;with_distractor
+images/val/station_07_0038.jpg,val,station_07,1,0,[69.78],glare_station
+images/val/station_07_0039.jpg,val,station_07,0,1,[],blur;glare_station;hard_negative
+images/val/station_08_0000.jpg,val,station_08,0,1,[],hard_negative
+images/val/station_08_0001.jpg,val,station_08,1,0,[7.96],with_distractor
+images/val/station_08_0002.jpg,val,station_08,1,0,[29.4],blur;high_noise;with_distractor
+images/val/station_08_0003.jpg,val,station_08,1,0,[21.85],low_light
+images/val/station_08_0004.jpg,val,station_08,2,0,"[11.16, 71.86]",high_noise;low_light;multi_gauge
+images/val/station_08_0005.jpg,val,station_08,1,0,[17.79],with_distractor
+images/val/station_08_0006.jpg,val,station_08,2,0,"[9.13, 88.3]",blur;multi_gauge
+images/val/station_08_0007.jpg,val,station_08,0,1,[],hard_negative
+images/val/station_08_0008.jpg,val,station_08,2,0,"[90.89, 4.34]",multi_gauge
+images/val/station_08_0009.jpg,val,station_08,1,0,[97.17],blur
+images/val/station_08_0010.jpg,val,station_08,2,0,"[31.51, 5.39]",multi_gauge
+images/val/station_08_0011.jpg,val,station_08,1,0,[30.91],blur;with_distractor
+images/val/station_08_0012.jpg,val,station_08,1,0,[96.03],blur
+images/val/station_08_0013.jpg,val,station_08,1,0,[87.21],
+images/val/station_08_0014.jpg,val,station_08,1,0,[84.51],blur;with_distractor
+images/val/station_08_0015.jpg,val,station_08,1,0,[46.91],high_noise
+images/val/station_08_0016.jpg,val,station_08,2,0,"[76.69, 94.98]",multi_gauge
+images/val/station_08_0017.jpg,val,station_08,1,0,[70.82],with_distractor
+images/val/station_08_0018.jpg,val,station_08,1,0,[54.41],low_light
+images/val/station_08_0019.jpg,val,station_08,2,0,"[96.17, 60.15]",high_noise;multi_gauge
+images/val/station_08_0020.jpg,val,station_08,1,0,[75.22],
+images/val/station_08_0021.jpg,val,station_08,0,1,[],hard_negative;high_noise
+images/val/station_08_0022.jpg,val,station_08,1,0,[83.13],blur
+images/val/station_08_0023.jpg,val,station_08,1,0,[80.81],with_distractor
+images/val/station_08_0024.jpg,val,station_08,1,0,[33.07],high_noise
+images/val/station_08_0025.jpg,val,station_08,1,0,[8.86],high_noise;with_distractor
+images/val/station_08_0026.jpg,val,station_08,2,0,"[90.51, 6.71]",blur;multi_gauge
+images/val/station_08_0027.jpg,val,station_08,1,0,[83.33],blur
+images/val/station_08_0028.jpg,val,station_08,2,0,"[74.97, 28.88]",blur;multi_gauge
+images/val/station_08_0029.jpg,val,station_08,2,0,"[93.97, 90.22]",low_light;multi_gauge
+images/val/station_08_0030.jpg,val,station_08,1,0,[87.15],high_noise
+images/val/station_08_0031.jpg,val,station_08,2,0,"[60.38, 13.34]",multi_gauge
+images/val/station_08_0032.jpg,val,station_08,1,0,[35.88],low_light
+images/val/station_08_0033.jpg,val,station_08,1,0,[15.38],
+images/val/station_08_0034.jpg,val,station_08,2,0,"[97.71, 14.18]",high_noise;low_light;multi_gauge
+images/val/station_08_0035.jpg,val,station_08,2,0,"[17.0, 5.21]",blur;high_noise;multi_gauge
+images/val/station_08_0036.jpg,val,station_08,1,0,[9.58],blur;with_distractor
+images/val/station_08_0037.jpg,val,station_08,1,0,[52.75],high_noise
+images/val/station_08_0038.jpg,val,station_08,1,0,[92.67],high_noise
+images/val/station_08_0039.jpg,val,station_08,0,1,[],hard_negative
+images/test/station_09_0000.jpg,test,station_09,1,0,[74.2],glare_station;occluded_station;steep_tilt
+images/test/station_09_0001.jpg,test,station_09,1,0,[86.15],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0002.jpg,test,station_09,2,0,"[86.53, 97.59]",glare_station;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_09_0003.jpg,test,station_09,1,0,[78.05],glare_station;occluded_station;steep_tilt
+images/test/station_09_0004.jpg,test,station_09,1,0,[73.03],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0005.jpg,test,station_09,1,0,[82.34],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0006.jpg,test,station_09,1,0,[74.84],glare_station;occluded_station;steep_tilt
+images/test/station_09_0007.jpg,test,station_09,0,1,[],glare_station;hard_negative;occluded_station
+images/test/station_09_0008.jpg,test,station_09,1,0,[92.95],glare_station;occluded_station;steep_tilt
+images/test/station_09_0009.jpg,test,station_09,1,0,[40.98],glare_station;high_noise;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0010.jpg,test,station_09,1,0,[25.66],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0011.jpg,test,station_09,1,0,[61.6],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0012.jpg,test,station_09,1,0,[81.84],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0013.jpg,test,station_09,1,0,[81.32],blur;glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0014.jpg,test,station_09,1,0,[78.76],blur;glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0015.jpg,test,station_09,2,0,"[15.6, 92.93]",glare_station;multi_gauge;occluded_station;steep_tilt
+images/test/station_09_0016.jpg,test,station_09,1,0,[89.85],glare_station;occluded_station;steep_tilt
+images/test/station_09_0017.jpg,test,station_09,1,0,[77.6],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0018.jpg,test,station_09,1,0,[21.34],blur;glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0019.jpg,test,station_09,1,0,[72.38],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0020.jpg,test,station_09,1,0,[86.93],blur;glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0021.jpg,test,station_09,1,0,[96.91],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0022.jpg,test,station_09,2,0,"[84.06, 20.21]",glare_station;high_noise;multi_gauge;occluded_station;steep_tilt
+images/test/station_09_0023.jpg,test,station_09,1,0,[19.67],glare_station;occluded_station;steep_tilt
+images/test/station_09_0024.jpg,test,station_09,1,0,[18.79],glare_station;occluded_station;steep_tilt
+images/test/station_09_0025.jpg,test,station_09,0,1,[],glare_station;hard_negative;occluded_station
+images/test/station_09_0026.jpg,test,station_09,0,1,[],glare_station;hard_negative;occluded_station
+images/test/station_09_0027.jpg,test,station_09,1,0,[28.98],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0028.jpg,test,station_09,1,0,[78.18],glare_station;high_noise;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0029.jpg,test,station_09,0,1,[],glare_station;hard_negative;occluded_station
+images/test/station_09_0030.jpg,test,station_09,1,0,[73.16],blur;glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0031.jpg,test,station_09,1,0,[76.41],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0032.jpg,test,station_09,1,0,[39.04],glare_station;occluded_station;steep_tilt
+images/test/station_09_0033.jpg,test,station_09,1,0,[95.05],glare_station;occluded_station;steep_tilt
+images/test/station_09_0034.jpg,test,station_09,1,0,[35.34],blur;glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_09_0035.jpg,test,station_09,1,0,[23.11],glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_09_0036.jpg,test,station_09,1,0,[72.72],glare_station;occluded_station;steep_tilt
+images/test/station_09_0037.jpg,test,station_09,1,0,[45.17],blur;glare_station;occluded_station;steep_tilt
+images/test/station_09_0038.jpg,test,station_09,1,0,[93.83],glare_station;occluded_station;steep_tilt
+images/test/station_09_0039.jpg,test,station_09,1,0,[58.98],blur;glare_station;high_noise;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0000.jpg,test,station_10,1,0,[38.62],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt
+images/test/station_10_0001.jpg,test,station_10,2,0,"[81.37, 48.52]",glare_station;high_noise;multi_gauge;occluded_station;steep_tilt
+images/test/station_10_0002.jpg,test,station_10,1,0,[65.43],glare_station;high_noise;low_light;occluded_station;small;steep_tilt
+images/test/station_10_0003.jpg,test,station_10,1,0,[93.83],blur;glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_10_0004.jpg,test,station_10,2,0,"[35.47, 74.84]",blur;glare_station;multi_gauge;occluded_station;steep_tilt
+images/test/station_10_0005.jpg,test,station_10,0,1,[],blur;glare_station;hard_negative;low_light;occluded_station
+images/test/station_10_0006.jpg,test,station_10,0,1,[],glare_station;hard_negative;high_noise;occluded_station
+images/test/station_10_0007.jpg,test,station_10,1,0,[90.41],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt
+images/test/station_10_0008.jpg,test,station_10,1,0,[91.15],glare_station;high_noise;low_light;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0009.jpg,test,station_10,1,0,[30.44],blur;glare_station;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0010.jpg,test,station_10,2,0,"[39.43, 85.26]",glare_station;multi_gauge;occluded_station;steep_tilt
+images/test/station_10_0011.jpg,test,station_10,1,0,[91.5],glare_station;high_noise;occluded_station;small;steep_tilt
+images/test/station_10_0012.jpg,test,station_10,1,0,[96.45],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0013.jpg,test,station_10,2,0,"[87.92, 49.87]",blur;glare_station;high_noise;low_light;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0014.jpg,test,station_10,1,0,[11.34],glare_station;high_noise;low_light;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0015.jpg,test,station_10,1,0,[51.73],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_10_0016.jpg,test,station_10,1,0,[81.41],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt
+images/test/station_10_0017.jpg,test,station_10,1,0,[82.63],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0018.jpg,test,station_10,1,0,[18.9],glare_station;occluded_station;steep_tilt
+images/test/station_10_0019.jpg,test,station_10,1,0,[26.67],glare_station;high_noise;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0020.jpg,test,station_10,2,0,"[57.23, 94.38]",glare_station;high_noise;low_light;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0021.jpg,test,station_10,2,0,"[74.24, 69.65]",glare_station;high_noise;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0022.jpg,test,station_10,2,0,"[69.64, 98.13]",glare_station;high_noise;multi_gauge;occluded_station;steep_tilt
+images/test/station_10_0023.jpg,test,station_10,0,1,[],glare_station;hard_negative;high_noise;low_light;occluded_station
+images/test/station_10_0024.jpg,test,station_10,2,0,"[35.5, 93.85]",glare_station;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0025.jpg,test,station_10,1,0,[13.22],glare_station;high_noise;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0026.jpg,test,station_10,1,0,[90.78],glare_station;low_light;occluded_station;steep_tilt;with_distractor
+images/test/station_10_0027.jpg,test,station_10,1,0,[77.53],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt
+images/test/station_10_0028.jpg,test,station_10,1,0,[54.08],glare_station;high_noise;occluded_station;steep_tilt
+images/test/station_10_0029.jpg,test,station_10,2,0,"[84.57, 12.46]",glare_station;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0030.jpg,test,station_10,1,0,[22.6],glare_station;low_light;occluded_station;small;steep_tilt
+images/test/station_10_0031.jpg,test,station_10,2,0,"[90.02, 57.04]",blur;glare_station;high_noise;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0032.jpg,test,station_10,0,1,[],glare_station;hard_negative;high_noise;low_light;occluded_station
+images/test/station_10_0033.jpg,test,station_10,1,0,[72.84],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt
+images/test/station_10_0034.jpg,test,station_10,1,0,[83.28],blur;glare_station;high_noise;occluded_station;small;steep_tilt
+images/test/station_10_0035.jpg,test,station_10,1,0,[36.81],blur;glare_station;high_noise;occluded_station;small;steep_tilt
+images/test/station_10_0036.jpg,test,station_10,2,0,"[70.01, 75.53]",blur;glare_station;high_noise;multi_gauge;occluded_station;small;steep_tilt
+images/test/station_10_0037.jpg,test,station_10,1,0,[9.97],blur;glare_station;high_noise;low_light;occluded_station;steep_tilt
+images/test/station_10_0038.jpg,test,station_10,2,0,"[59.93, 74.1]",glare_station;high_noise;multi_gauge;occluded_station;steep_tilt
+images/test/station_10_0039.jpg,test,station_10,2,0,"[94.64, 93.09]",glare_station;multi_gauge;occluded_station;steep_tilt

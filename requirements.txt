@@ -1,0 +1,9 @@
+torch
+torchvision
+ultralytics
+opencv-python-headless
+pillow
+numpy
+matplotlib
+gradio
+imageio-ffmpeg
